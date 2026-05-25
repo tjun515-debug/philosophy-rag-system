@@ -1,2 +1,22 @@
 # philosophy-rag-system
-# Philosophy RAG System  ## Purpose 哲学論文の検索・読解・注釈支援システム。 開発未経験で勉強しながら作ってみる。自分の研究作業の助けになるものを目指す。
+# Philosophy RAG System
+
+## Purpose
+哲学論文の検索・読解・注釈支援システム。
+
+## Planned Features
+- PDF OCR
+- RAG search
+- Concept retrieval
+- Multi-language support
+
+## Tech Stack
+- Python
+- FastAPI
+- PostgreSQL
+- React
+
+## Current Status
+Initial setup
+
+開発未経験から学習しながら作ってみる
